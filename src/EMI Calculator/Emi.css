@@ -1,0 +1,13 @@
+.paragraph{
+    background-color: rgb(168, 164, 164);
+    border-radius: 5px;
+}
+.firstContainer input{
+   border: 1px solid rgb(93, 90, 90);
+    border-radius: 4px;
+    height: 35px;
+    
+}
+.rangeInput{
+    margin-top:20px ;
+}

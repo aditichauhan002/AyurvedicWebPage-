@@ -1,0 +1,16 @@
+import React from "react";
+import "./Another.css";
+function Another({ img }) {
+  return (
+    <>
+    <h1>LETS CREATE A SIMPLE CARD</h1>
+    <div className="container">
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium laborum adipisci delectus ipsa voluptate voluptas, dolor totam et nostrum magni facilis suscipit architecto inventore distinctio quo, in ex, dolore esse quod dolorum expedita? Laboriosam et blanditiis necessitatibus dolore. Ducimus iusto earum odit quidem perferendis atque neque, quaerat cupiditate autem incidunt enim in obcaecati rem quasi, voluptas quas, voluptatum explicabo ullam velit sunt laboriosam eum qui reiciendis! A quod quibusdam iusto, voluptatum atque velit, dignissimos sit explicabo id assumenda maxime sunt ex repellendus quas nostrum! Eaque eos sequi minima animi ad amet corporis nihil odit cupiditate tempore consequatur corrupti doloremque omnis beatae recusandae ratione, mollitia repudiandae? Hic quis ipsum, repellat eum repudiandae sit maiores eos autem tempora necessitatibus ipsam perferendis cumque, magni illo sint molestias. Harum ratione voluptates nam voluptatum, et veritatis deleniti, deserunt beatae fugiat quae quos adipisci quasi. Libero reprehenderit tempora qui fuga illum facilis minus omnis recusandae impedit excepturi accusantium nemo accusamus amet adipisci molestias magni pariatur dolores inventore molestiae, debitis quisquam laudantium! Repellat doloribus excepturi nostrum. Eum nulla, officia asperiores nesciunt velit doloribus tempora aperiam rerum est magnam numquam corrupti laudantium molestiae perferendis aut voluptatibus totam a atque veritatis sapiente necessitatibus eveniet maiores odit. Molestias dignissimos maxime, fuga soluta ipsa rem sint voluptate sunt possimus beatae excepturi minima earum vel! Eos eveniet saepe velit magni beatae consequatur cum, consectetur dignissimos dolorum quia et doloremque excepturi ea porro molestias rem officia at. Voluptas natus, consequuntur dolor repellendus magnam a nostrum perferendis, placeat quia iste labore at tenetur rerum veritatis eius dolores praesentium. Delectus enim magnam autem consectetur ullam! Facere ea soluta harum et vero odit itaque fugiat dolorem id velit. Expedita sunt itaque, odit nemo repellendus illo sequi inventore porro animi et, modi iusto assumenda dicta possimus quam quasi, cum laborum ex saepe. Et ratione unde quia amet illum tempora esse molestias necessitatibus, voluptas, perspiciatis quas eum consectetur dolores. Saepe fugit rem natus? Cum quia aperiam, voluptatum adipisci architecto dolores ipsam mollitia odit harum officia facilis, consequuntur rerum. Illum eligendi maxime est possimus fuga quo id dolorem nam saepe? Quas, vitae, rem quaerat, illum quae error delectus nulla modi dicta ad dolorem quam maxime sit! Sit distinctio deserunt esse corporis aspernatur ipsa eos laborum recusandae harum, quia obcaecati non hic praesentium aut ullam voluptatem eaque laboriosam a quae mollitia quasi fugiat dolorum iste id! Ipsum, quis nulla quisquam perferendis aperiam maiores non facilis officiis illo rem consectetur molestias?</p>
+      <img src={img} alt="" />
+    </div>
+    </>
+    
+  );
+}
+
+export default Another;

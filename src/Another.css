@@ -1,0 +1,12 @@
+.container{
+   display: flex;
+   justify-content: space-evenly;
+}
+h1{
+    margin-left: 400px;
+}
+img{
+    height: 100%;
+    width: 100%;
+}
+

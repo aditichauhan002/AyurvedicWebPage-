@@ -1,0 +1,5 @@
+input[type="radio"] {
+  transform: scale(1.5); /* Increase size — adjust as you like */
+  margin-right: 5px; /* Space between button and label */
+  cursor: pointer;
+}
